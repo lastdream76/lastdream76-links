@@ -6,7 +6,7 @@
 
 ## English
 
-A minimal static portfolio site showcasing links to GitHub, Modrinth mods, and Discord contact.
+A minimal static portfolio site showcasing GitHub projects, modding platforms, social profiles, chess profiles, and gaming accounts.
 
 ### Features
 
@@ -52,7 +52,7 @@ MIT License
 
 ## Русский
 
-Минималистичный статический сайт портфолио со ссылками на GitHub, моды Modrinth и Discord.
+Минималистичный статический сайт-портфолио со ссылками на проекты GitHub, платформы модов, социальные и шахматные профили, а также игровые аккаунты.
 
 ### Возможности
 
